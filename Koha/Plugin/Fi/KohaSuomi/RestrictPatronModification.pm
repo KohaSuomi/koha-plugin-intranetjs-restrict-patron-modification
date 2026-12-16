@@ -33,14 +33,15 @@ sub get_localized_metadata {
 
     if ($lang eq 'sv-SE') {
         $name = "IntranetUserJS: Begränsa ändring av låntagare per kategori";
-        $description = "Begränsa redigering av specifika låntagarkategorier till endast superlibrarian-behörighet (förhindrar personal från att ändra förnamn, efternamn och lånekortsnummer för en angiven användare, samt från att skapa nya användare av den angivna kategorin och att ändra befintliga användare till dessa kategorier). Konfigurerbar. (Lokala databaser)";
+        $description = "Begränsa redigering av specifika låntagarkategorier till endast superlibrarian-behörighet. Förhindrar personal från att ändra förnamn, efternamn och lånekortsnummer för en angiven användare, samt från att skapa nya användare av den angivna kategorin och att ändra befintliga användare till dessa kategorier. Konfigurerbar. (Lokala databaser)";
     
     } elsif ($lang eq 'fi-FI' ) {
-        $name = "IntranetUserJS: Rajoita asiakastyyppien muokkaus";
-        $description = "Rajaa tiettyjen asiakastyyppien muokkaamisen vain superlibrarian-oikeudelle (estää virkailijoita muuttamasta määritetyn käyttäjän etunimeä, sukunimeä ja kirjastokortin numeroa ja luomasta uusia määritettyä tyyppiä olevia käyttäjiä ja muuttamasta olemassa olevia käyttäjiä näiksi tyypeiksi). Määritettävissä. (Paikalliskannat).";
+        $name = "IntranetUserJS: Rajoita määritettyjen asiakastyyppien asiakkaiden muokkausta";
+        $description = "Rajaa tiettyjen asiakastyyppien muokkaamisen vain superlibrarian-oikeudelle. Se estää virkailijoita muuttamasta käyttäjän etunimeä, sukunimeä ja kirjastokortin numeroa ja luomasta uusia määritettyjä tyyppejä olevia käyttäjiä ja muuttamasta olemassa olevien käyttäjien asiakastyyppiä määritetyiksi tyypeiksi. Määritettävissä. (Paikalliskannat).
+        ";
     } else {
         $name = "IntranetUserJS: Restrict patron modification by category";
-        $description = "Restrict modification of specific patron categories to superlibrarian privileges only (prevents staff from changing the first name, last name and library card number of a specified user, as well as creating new users of the specified category and changing existing users to these categories). Configurable. (Local databases).";
+        $description = "Restrict modification of specific patron categories to superlibrarian permission only (prevents staff from changing the first name, last name and library card number of the users in specified categories, as well as creating new users of the specified category and changing existing users to these categories). Configurable. (Local databases)";
     }
     return ($name, $description);
 }
